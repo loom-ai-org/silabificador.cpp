@@ -1,3 +1,5 @@
+> **This functionality is now native to o2i loom exports. This repository is no longer needed or maintained.**
+
 # silabificador.cpp
 
 A C++17 port of [silabificador](https://github.com/TigreGotico/silabificador), the
